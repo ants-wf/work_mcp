@@ -1,0 +1,22 @@
+{
+  "servers": {
+    "my-calculator": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory", "${workspaceFolder}/my-mcp-server",
+        "server.py"
+      ]
+    },
+    "db-query": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory", "${workspaceFolder}/my-mcp-server",
+        "db_server.py"
+      ]
+    }
+  }
+}
